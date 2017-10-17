@@ -132,7 +132,7 @@ python train.py  \
     --every_nth 2 \
     --dim_z_content 50 \
     --dim_z_motion 10 \
-    --dim_z_category 5 \
+    --dim_z_category 4 \
     ../data/actions ../logs/actions
 ```
 
