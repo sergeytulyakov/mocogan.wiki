@@ -32,6 +32,8 @@ and the necessary dependencies:
 
 ```bash
 pip install -U docopt pyyaml numpy matplotlib tqdm Pillow tensorflow scipy
+pip install http://download.pytorch.org/whl/cu80/torch-0.2.0.post3-cp27-cp27mu-manylinux1_x86_64.whl && \
+pip install torchvision
 ```
 
 `tensorflow` is required to use tensorboard visualizations
