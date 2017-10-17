@@ -40,7 +40,12 @@ pip install torchvision
 
 # Preparing the data
 
-MoCoGAN training script uses jpg video representation, where all frames are concatenated either horizontally or vertically. The training script will automatically determine if it is a horizontal or vertical video. If your videos have categories (such as facial expressions or human actions) make sure you put your data into folders, where all videos that share the category are located under the same folder (see `data/shapes` or `data/actions` for example):
+MoCoGAN training script uses jpg video representation, where all frames are concatenated either horizontally or vertically. The training script will automatically determine if it is a horizontal or vertical video. Several examples are given below:
+
+![Horizontal video example](https://github.com/sergeytulyakov/mocogan/raw/master/data/actions/0/00000003.jpg)
+![Horizontal video example](https://github.com/sergeytulyakov/mocogan/raw/master/data/actions/3/00000044.jpg)
+
+If your videos have categories (such as facial expressions or human actions) make sure you put your data into folders, where all videos that share the category are located under the same folder (see `data/shapes` or `data/actions` for example):
 
 ```bash
 data/
@@ -52,6 +57,8 @@ data/
       00000001.jpg
   ..........
 ```
+
+
 
 # Training
 
@@ -195,3 +202,12 @@ Options:
 ```
 
 **Note that you need to have ffmpeg installed in your system**
+
+# Visualizing training using tensorboard
+
+The training script samples the model every `--print_every` batches. You can visualize images and videos as well as loss values using tensorboard:
+
+```bash
+cd ../logs/
+tensorboard --logdir=./ --port=8890
+```
