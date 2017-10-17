@@ -154,7 +154,6 @@ To do this run the following:
 python train.py  \
     --image_batch 32 \
     --video_batch 32 \
-    --use_infogan \
     --use_noise \
     --noise_sigma 0.1 \
     --image_discriminator PatchImageDiscriminator \
