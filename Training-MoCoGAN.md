@@ -112,38 +112,38 @@ To train on human actions run the following:
 
 ```bash
 python train.py  \
-	--image_batch 32 \
-	--video_batch 32 \
-	--use_infogan \
-	--use_noise \
-	--noise_sigma 0.1 \
-	--image_discriminator PatchImageDiscriminator \
-	--video_discriminator CategoricalVideoDiscriminator \
-	--print_every 100 \
-	--every_nth 2 \ 
-	--dim_z_content 50 \
-	--dim_z_motion 10 \
-	--dim_z_category 5 \
-	../data/actions ../logs/actions
+    --image_batch 32 \
+    --video_batch 32 \
+    --use_infogan \
+    --use_noise \
+    --noise_sigma 0.1 \
+    --image_discriminator PatchImageDiscriminator \
+    --video_discriminator CategoricalVideoDiscriminator \
+    --print_every 100 \
+    --every_nth 2 \
+    --dim_z_content 50 \
+    --dim_z_motion 10 \
+    --dim_z_category 5 \
+    ../data/actions ../logs/actions
 ```
 
 To train on synthetic shape motions execute the following:
 
 ```bash
 python train.py  \
-	--image_batch 32 \
-	--video_batch 32 \
-	--use_infogan \
-	--use_noise \
-	--noise_sigma 0.1 \
-	--image_discriminator PatchImageDiscriminator \
-	--video_discriminator CategoricalVideoDiscriminator \
-	--print_every 100 \
-	--every_nth 2 \ 
-	--dim_z_content 50 \
-	--dim_z_motion 10 \
-	--dim_z_category 2 \
-	../data/shapes ../logs/shapes
+    --image_batch 32 \
+    --video_batch 32 \
+    --use_infogan \
+    --use_noise \
+    --noise_sigma 0.1 \
+    --image_discriminator PatchImageDiscriminator \
+    --video_discriminator CategoricalVideoDiscriminator \
+    --print_every 100 \
+    --every_nth 2 \
+    --dim_z_content 50 \
+    --dim_z_motion 10 \
+    --dim_z_category 2 \
+    ../data/shapes ../logs/shapes
 ```
 
 ## Training without categories
@@ -152,18 +152,18 @@ To do this run the following:
 
 ```bash
 python train.py  \
-	--image_batch 32 \
-	--video_batch 32 \
-	--use_infogan \
-	--use_noise \
-	--noise_sigma 0.1 \
-	--image_discriminator PatchImageDiscriminator \
-	--video_discriminator PatchVideoDiscriminator \
-	--print_every 100 \
-	--every_nth 2 \ 
-	--dim_z_content 50 \
-	--dim_z_motion 10 \
-	../data/actions ../logs/actions-wo-categories
+    --image_batch 32 \
+    --video_batch 32 \
+    --use_infogan \
+    --use_noise \
+    --noise_sigma 0.1 \
+    --image_discriminator PatchImageDiscriminator \
+    --video_discriminator PatchVideoDiscriminator \
+    --print_every 100 \
+    --every_nth 2 \
+    --dim_z_content 50 \
+    --dim_z_motion 10 \
+    ../data/actions ../logs/actions-wo-categories
 ```
 
 # Generating videos using a trained model
